@@ -43,3 +43,14 @@ KNN permite ilustrar la clasificación de preferencias. La revisión con GitHub 
 ## Referencias
 - https://docs.github.com/en/copilot
 - https://docs.github.com/en/copilot/getting-started-with-github-copilot
+
+## Resultados verificados en GitHub Actions
+La [ejecución automática](https://github.com/vitokoagrosuper-web/AI_Project/actions/runs/47983206422) terminó correctamente. El registro del trabajo muestra exactitud de 100 % (18 de 18 ejemplos de prueba) y predicción Audifonos. Matriz de confusión:
+
+| Real / Predicha | Audifonos | Monitor | Teclado |
+|---|---:|---:|---:|
+| Audifonos | 6 | 0 | 0 |
+| Monitor | 0 | 6 | 0 |
+| Teclado | 0 | 0 | 6 |
+
+El estudiante abrió VS Code mediante Codespaces en iPhone, pero no logró ejecutar comandos con su teclado. Se recurrió a GitHub Actions como alternativa; no se afirma que la ejecución haya ocurrido en VS Code. El resultado corresponde exclusivamente a datos sintéticos.
