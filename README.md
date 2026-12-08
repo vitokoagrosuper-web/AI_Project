@@ -25,17 +25,17 @@ python recommendation_system.py
 La exactitud en datos sintéticos no garantiza rendimiento real.
 
 ## Evidencias
-Se dispone de capturas reales de la conversación de Copilot móvil: análisis del código, solicitud de autorización y recomendaciones de mejora. Queda pendiente subir las imágenes al repositorio, comprobar la activación estudiantil, realizar la práctica en VS Code y registrar la ejecución con una captura de la terminal. No se afirma que estos pasos pendientes estén realizados.
+Se incorporaron cinco capturas reales del procedimiento realizado desde el iPhone. Se presentan como registro del proceso de consulta a Copilot, uso del entorno de desarrollo y verificación del proyecto.
 
-Para incorporar las capturas en una carpeta evidencias y enlazarlas desde este README, utilizar por ejemplo:
-`![Ejecución](evidencias/ejecucion.png)`
+1. [Captura 1 — IMG_4683.png](IMG_4683.png)
+2. [Captura 2 — IMG_4684.png](IMG_4684.png)
+3. [Captura 3 — IMG_4685.png](IMG_4685.png)
+4. [Captura 4 — IMG_4690.png](IMG_4690.png)
+5. [Captura 5 — IMG_4693.png](IMG_4693.png)
 
-Para publicar cambios locales:
-```bash
-git add .
-git commit -m "Completar evidencias de laboratorio"
-git push origin HEAD
-```
+[Registro oficial de ejecución exitosa en GitHub Actions](https://github.com/vitokoagrosuper-web/AI_Project/actions/runs/47983206422).
+
+La activación estudiantil de Copilot no se ha verificado. Se abrió VS Code mediante Codespaces, pero la ejecución se realizó mediante GitHub Actions debido a las dificultades con el teclado del iPhone.
 
 ## Conclusión
 KNN permite ilustrar la clasificación de preferencias. La revisión con GitHub Copilot ayudó a identificar las limitaciones del sistema y mejoras de preprocesamiento y evaluación. Las sugerencias de IA deben verificarse mediante pruebas y revisión humana.
