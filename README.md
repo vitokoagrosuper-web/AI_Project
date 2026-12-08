@@ -2,39 +2,43 @@
 Actividad formativa GitHub Copilot | INACAP | Unidad 3, semana 8
 
 ## Objetivo
-Explorar la asistencia de IA en programación y aplicar aprendizaje automático supervisado mediante K vecinos más cercanos (KNN).
+Explorar la asistencia de inteligencia artificial en programación y aplicar aprendizaje supervisado con K vecinos más cercanos (KNN).
 
 ## Datos y metodología
-El CSV contiene 90 registros sintéticos, 30 por categoría (audífonos, teclado y monitor). Las tres características numéricas representan preferencias de presupuesto, multimedia y productividad en escala de 1 a 10. Se utiliza 80 % de los datos para entrenar y 20 % para evaluar, con semilla 42 y partición estratificada. El modelo clasifica el perfil según sus cinco vecinos más cercanos. Es una demostración educativa, no un recomendador validado con clientes reales.
+Se utilizan 90 registros sintéticos, 30 por categoría (audífonos, teclado y monitor). Las tres características numéricas representan perfiles ilustrativos. La división estratificada reserva 80 % para entrenamiento y 20 % para prueba, con semilla 42. El modelo utiliza cinco vecinos. Se trata de una clasificación de categorías, no de recomendaciones personalizadas basadas en historial real.
 
-## Ejecución
+## Desarrollo y uso de Copilot
+1. Se creó el repositorio público AI_Project desde GitHub para iPhone, con README y .gitignore de Python.
+2. Se publicó el código base elaborado con asistencia de ChatGPT, el CSV y las dependencias.
+3. En GitHub Copilot para iPhone se solicitó analizar recommendation_system.py, explicar KNN y sugerir mejoras. Copilot explicó la carga del CSV y las características y observó que el modelo clasifica categorías sin personalización.
+4. Se solicitó una versión mejorada con StandardScaler y matriz de confusión. Copilot solicitó autorización para modificar la rama principal. Su respuesta posterior indicó que no podía aplicar la actualización en ese turno, pero enumeró las mejoras. Al consultar posteriormente el repositorio se comprobó que el archivo ya contenía dichas mejoras.
+5. La versión actual incorpora Pipeline con StandardScaler y KNN, comprobación de columnas, eliminación de filas incompletas, partición estratificada, exactitud y matriz de confusión. El escalador se ajusta sobre el entrenamiento para evitar filtración de datos.
+
+## Ejecución en Visual Studio Code
+Abrir la terminal integrada y ejecutar:
 ```bash
+git clone https://github.com/vitokoagrosuper-web/AI_Project.git
+cd AI_Project
 python -m pip install -r requirements.txt
 python recommendation_system.py
 ```
 La exactitud en datos sintéticos no garantiza rendimiento real.
 
-## Procedimiento y evidencias
-1. Se creó la cuenta y el repositorio público AI_Project con README y .gitignore de Python.
-2. Se incorporó el código base preparado con ChatGPT, junto con el CSV y las dependencias, mediante commits en GitHub.
-3. Pendiente: solicitar o activar el acceso estudiantil a GitHub Copilot y clonar el repositorio desde Visual Studio Code:
-```bash
-git clone https://github.com/vitokoagrosuper-web/AI_Project.git
-cd AI_Project
-```
-4. Pendiente: utilizar Copilot en VS Code con el prompt «Crea o revisa un sistema de recomendación de productos en Python con pandas y scikit-learn, usando KNeighborsClassifier con cinco vecinos, CSV con tres características y una etiqueta, división 80/20, exactitud y predicción de ejemplo». Revisar y registrar cambios.
-5. Instalar dependencias, ejecutar el programa y guardar capturas reales de Copilot y de la terminal, sin datos sensibles.
-6. Incorporar las capturas en una carpeta evidencias y enlazarlas en este README, por ejemplo: `![Ejecución](evidencias/ejecucion.png)`. Describir el proceso real.
-7. Publicar los cambios con:
+## Evidencias
+Se dispone de capturas reales de la conversación de Copilot móvil: análisis del código, solicitud de autorización y recomendaciones de mejora. Queda pendiente subir las imágenes al repositorio, comprobar la activación estudiantil, realizar la práctica en VS Code y registrar la ejecución con una captura de la terminal. No se afirma que estos pasos pendientes estén realizados.
+
+Para incorporar las capturas en una carpeta evidencias y enlazarlas desde este README, utilizar por ejemplo:
+`![Ejecución](evidencias/ejecucion.png)`
+
+Para publicar cambios locales:
 ```bash
 git add .
 git commit -m "Completar evidencias de laboratorio"
 git push origin HEAD
 ```
-8. Entregar el enlace del repositorio en un Word con los datos del estudiante en el AAI.
 
 ## Conclusión
-KNN permite ilustrar la clasificación de preferencias y la recomendación de categorías. La asistencia de Copilot debe complementarse con revisión humana, pruebas y documentación. La interacción efectiva con Copilot y las capturas del laboratorio están pendientes.
+KNN permite ilustrar la clasificación de preferencias. La revisión con GitHub Copilot ayudó a identificar las limitaciones del sistema y mejoras de preprocesamiento y evaluación. Las sugerencias de IA deben verificarse mediante pruebas y revisión humana.
 
 ## Referencias
 - https://docs.github.com/en/copilot
